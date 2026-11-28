@@ -75,7 +75,7 @@ def inputs(captured: dict[str, Any], target: str) -> dict[str, object]:
         if target == "fastapi"
         else (VersionPin("chi", "5.5.0"),),
         toolchain_locks=(
-            VersionPin("php", "8.4.27"),
+            VersionPin("php", "8.4.28"),
             VersionPin("tree-sitter-php", "0.24.1"),
             VersionPin("python", "3.12.13") if target == "fastapi" else VersionPin("go", "1.27.0"),
         ),
