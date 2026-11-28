@@ -15,6 +15,8 @@ from tree_sitter import Language, Node, Parser
 from .database import schema_tables, used_tables
 
 VERSION = "0.1.0a1"
+# The framework version locked by locks/laravel/composer.lock.
+LARAVEL_VERSION = "12.71.0"
 SCHEMA = "sanka.php-capture/v1"
 MANIFEST = "sanka-php.json"
 PARSER = "tree-sitter/0.25.2+tree-sitter-php/0.24.1"
@@ -627,7 +629,8 @@ def capture(root: Path) -> dict[str, Any]:
         qualified = Path(__file__).parent / "locks/laravel/composer.lock"
         if inventory.get("composer.lock") != hashlib.sha256(qualified.read_bytes()).hexdigest():
             gaps.append(
-                "source Composer lock must exactly match the complete qualified Laravel lock"
+                "source Composer lock must exactly match the complete qualified "
+                f"Laravel {LARAVEL_VERSION} lock"
             )
     models = []
     if dialect != "none":

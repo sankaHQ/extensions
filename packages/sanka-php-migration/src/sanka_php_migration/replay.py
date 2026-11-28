@@ -23,13 +23,12 @@ from urllib.parse import quote, urlsplit, urlunsplit
 
 from sanka_http_replay import compare, load_scenarios, validate_observations
 
-from .capture import canonical, capture, digest, safe_file
+from .capture import LARAVEL_VERSION, canonical, capture, digest, safe_file
 from .render import render
 
 RUNNERS = Path(__file__).parent / "runners"
 LOCKS = Path(__file__).parent / "locks"
 PHP_VERSION = "8.4.27"
-LARAVEL_VERSION = "12.70.1"
 MAX_BYTES = 20_000_000
 
 
