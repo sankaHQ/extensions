@@ -28,7 +28,7 @@ from .render import render
 
 RUNNERS = Path(__file__).parent / "runners"
 LOCKS = Path(__file__).parent / "locks"
-PHP_VERSION = "8.4.27"
+PHP_VERSION = "8.4.28"
 MAX_BYTES = 20_000_000
 
 

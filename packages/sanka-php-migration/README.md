@@ -57,7 +57,7 @@ The target has no PHP subprocess fallback.
 Test and Verify require a prepared disposable Linux environment. Acquisition of
 pinned Composer, Python and Go dependencies happens before replay. The checked-in
 CI workflow executes all source/target/database lanes and deliberately changes a
-candidate response to demonstrate a failed Verify. It uses patched PHP 8.4.27,
+candidate response to demonstrate a failed Verify. It uses patched PHP 8.4.28,
 Laravel 12.71.0, Python 3.12.13 and Go 1.27.0. Dependency locks ship in the wheel.
 
 `SANKA_PHP_REPLAY=1` is an operator attestation that the Linux process is disposable

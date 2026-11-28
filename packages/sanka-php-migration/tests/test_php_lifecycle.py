@@ -122,7 +122,7 @@ def test_laravel_plan_requires_the_complete_qualified_source_lock(
     if change == "missing-composer":
         (tmp_path / "composer.json").unlink()
     elif change == "missing-framework":
-        (tmp_path / "composer.json").write_text('{"require":{"php":"8.4.27"}}')
+        (tmp_path / "composer.json").write_text('{"require":{"php":"8.4.28"}}')
     elif change == "missing-lock":
         (tmp_path / "composer.lock").unlink()
     elif change in {"transitive", "platform"}:
